@@ -1,9 +1,9 @@
 {
   "user": "1hamzaachour-ai",
-  "fetched_at": "2026-12-12T22:12:07Z",
+  "fetched_at": "2026-12-13T21:37:44Z",
   "range": {
-    "start": "2025-12-07",
-    "end": "2026-12-12"
+    "start": "2025-12-14",
+    "end": "2026-12-13"
   },
   "stats": {
     "total": 71,
@@ -31,13 +31,6 @@
     "2026-12": 0
   },
   "days": [
-    {"date": "2025-12-07", "count": 0, "level": 0},
-    {"date": "2025-12-08", "count": 0, "level": 0},
-    {"date": "2025-12-09", "count": 0, "level": 0},
-    {"date": "2025-12-10", "count": 0, "level": 0},
-    {"date": "2025-12-11", "count": 0, "level": 0},
-    {"date": "2025-12-12", "count": 0, "level": 0},
-    {"date": "2025-12-13", "count": 0, "level": 0},
     {"date": "2025-12-14", "count": 0, "level": 0},
     {"date": "2025-12-15", "count": 0, "level": 0},
     {"date": "2025-12-16", "count": 0, "level": 0},
@@ -401,6 +394,7 @@
     {"date": "2026-12-09", "count": 0, "level": 0},
     {"date": "2026-12-10", "count": 0, "level": 0},
     {"date": "2026-12-11", "count": 0, "level": 0},
-    {"date": "2026-12-12", "count": 0, "level": 0}
+    {"date": "2026-12-12", "count": 0, "level": 0},
+    {"date": "2026-12-13", "count": 0, "level": 0}
   ]
 }
