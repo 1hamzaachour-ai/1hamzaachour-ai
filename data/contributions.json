@@ -1,14 +1,14 @@
 {
   "user": "1hamzaachour-ai",
-  "fetched_at": "2026-12-24T13:54:03Z",
+  "fetched_at": "2026-12-25T13:47:33Z",
   "range": {
     "start": "2025-12-21",
-    "end": "2026-12-24"
+    "end": "2026-12-25"
   },
   "stats": {
     "total": 77,
     "active_days": 21,
-    "current_streak": 1,
+    "current_streak": 0,
     "longest_streak": 2,
     "best_day": {
       "date": "2026-07-13",
@@ -399,6 +399,7 @@
     {"date": "2026-12-21", "count": 1, "level": 1},
     {"date": "2026-12-22", "count": 0, "level": 0},
     {"date": "2026-12-23", "count": 2, "level": 2},
-    {"date": "2026-12-24", "count": 0, "level": 0}
+    {"date": "2026-12-24", "count": 0, "level": 0},
+    {"date": "2026-12-25", "count": 0, "level": 0}
   ]
 }
